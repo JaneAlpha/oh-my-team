@@ -1,0 +1,6 @@
+openjiuwen @ git+https://gitcode.com/openJiuwen/agent-core.git
+python-dotenv
+pyyaml
+opentelemetry-sdk
+opentelemetry-exporter-otlp-proto-common
+aiosqlite

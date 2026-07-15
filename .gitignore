@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.agent_workspace/
+.jiuwenswarm/
+.agent_history/
+logs/
+DeepRead/
+output/
+__pycache__/
